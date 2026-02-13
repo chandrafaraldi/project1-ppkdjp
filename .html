@@ -1,0 +1,32 @@
+
+
+const siswa = {
+    nama: "vincensius",
+    nilaiTeori: 85,
+    nilaiPraktek: 78,
+    kehadiranPersen: 95,
+    pelanggaranBerat: false
+  };
+  
+  let status = "";
+  let rataRata = (siswa.nilaiTeori + siswa.nilaiPraktek) / 2;
+  
+  if (siswa.pelanggaranBerat) {
+    status = "Tidak Lulus (Pelanggaran Disiplin)";
+  } else if (siswa.kehadiranPersen < 90) {
+    status = "Tidak Lulus (Kehadiran Kurang)";
+  } else if (siswa.nilaiTeori < 75) {
+    status = "Tidak Lulus (Teori Kurang)";
+  } else if (siswa.nilaiPraktek < 80) {
+    status = "Tidak Lulus (Praktek Kurang)";
+  } else {
+    if (rataRata > 90) {
+      status = "Lulus dengan Predikat Baik";
+    } else {
+      status = "Lulus";
+    }
+  }
+  
+  console.log("Nama:", siswa.nama);
+  console.log("Rata-rata:", rataRata);
+  console.log("Status:", status);

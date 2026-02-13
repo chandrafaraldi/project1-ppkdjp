@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h3>ovbjeck</h3>
+  <script>
+    const siswa ={
+      nama:"chandra",
+      umur:27,
+      jurusan:"web programer"
+    }
+    siswa.alamat ="bekasi"
+    siswa.nama =" budi"
+    siswa.gender="laki-laki"
+    delete siswa.alamat
+    console.log(siswa);
+    console.log(siswa.nama);
+    console.log(siswa.umur);
+    console.log(siswa.jurusan);
+    console.log(siswa.gender); 
+
+    for(let key in siswa){
+      console.log(`${key} : ${siswa[key]}`)
+    }
+
+    Object.keys(siswa).forEach((key)=>{
+      console.log(`${key} : ${siswa[key]}`)
+    })
+
+    const peserta = [ 
+      { nama: "chandra", umur:26, jurusan: "web dev", nilai: 100 },
+      { nama: "bambang", umur:27, jurusan: "web dev", nilai: 90 },
+      { nama: "susi", umur:27, jurusan: "web dev", nilai: 80 }
+    ]
+    peserta.push({ nama: "wawan", umur: 29, jurusan: "web dev", nilai: 70 })
+
+    const cariIndex = peserta.findIndex(item=>item.nama === 'chandra')
+    if(cariIndex !== -1){
+      peserta.splice(cariIndex,1)
+    }
+    console.log(peserta[0].nama)
+    const pesertaBaru = peserta.filter(item => item.nama !== "susi")
+    console.log(pesertaBaru)
+    console.log(peserta)
+  </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quis 2</title>
+</head>
+<body>
+    <!-- 
+        buatlah sistem passing grade
+        siswa dinyatakana lulus, ketika memenuhi semua syarat sebagai berikut:
+        1. nilai teori 75
+        2. nilai praktek minimal 80
+        3. kehadiran minimal 90%
+        4. tidak memiliki pelanggaran berat
+
+        ketentuan:
+        jika rata-rata > 90 maka lulus dengan predikat baik
+        selai itu lulus
+
+        kehadiran kurang dari 90% tidak lulus(kehadiran kurang)
+        nilai teori kurang dari 75 tidak lulus(teori kurang)
+        nilai praktek kurang dari 80 tidak lulus(praktek kurang)
+        jika ada pelanggaran berat tidak lulus (pelanggaran disiplin)
+
+        output
+        nama : Vicensiu chandra daluda cako 
+        rata-rata : 81.5
+        status : lulus
+
+        rumus menghitung rata-rata: ()nilai teori + nilai praktek) / 2
+    -->
+    <script>
+           const siswa = {
+            nama: "vincensiu chandra daluda faraldi",
+                nilaiTeori: 72, 
+                nilaiPraktek: 80, 
+                kehadiranPersen:90, 
+                pelanggaranBerat: false
+        }; 
+       let status = "";
+       let rataRata = (siswa.nilaiTeori + siswa.nilaiPraktek) / 2;
+
+       
+       if (siswa.pelanggaranBerat) {
+            status = "Tidak Lulus (Pelanggaran Disiplin)";
+       } 
+        else if (siswa.kehadiranPersen < 90){
+            status = "Tidak Lulus (Kehadiran Kurang)";
+       }
+        else if(siswa.nilaiPraktek7 < 75){
+           status =" tidak lulus  (kurang teori)";
+       }
+        else if (siswa.nilaiPraktek < 80) 
+         status = "Tidak Lulus (Praktek Kurang)";
+        
+        else {status = "Lulus";
+        }
+        console.log("Nama:", siswa.nama);
+        console.log("Rata-rata:", rataRata);
+        console.log("Status:", status);
+    
+    </script>
+</body>
+</html>
